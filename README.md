@@ -1,4 +1,4 @@
-[![I am Pikeo.](https://readme-typing-svg.demolab.com/?lines=Hey+there+!;+I+am+Pikeo+.)](https://git.io/typing-svg)
+[![I am Pikeo.](https://readme-typing-svg.demolab.com/?lines=Hey+there+!;+I+am+Pikeo.)](https://git.io/typing-svg)
 <!--
 **pikeodotdev/pikeodotdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
